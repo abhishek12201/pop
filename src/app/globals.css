@@ -1,0 +1,96 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 213 64% 9%; /* #071426 */
+    --foreground: 208 44% 93%; /* #E6EEF3 */
+
+    --card: 208 56% 13%; /* #0F2433 */
+    --card-foreground: 208 44% 93%; /* #E6EEF3 */
+
+    --popover: 212 57% 10%; /* #0B1826 */
+    --popover-foreground: 208 44% 93%; /* #E6EEF3 */
+
+    --primary: 188 100% 43%; /* #00B8D9 */
+    --primary-foreground: 213 64% 9%; /* #071426 */
+
+    --secondary: 212 57% 10%; /* #0B1826 - surface */
+    --secondary-foreground: 208 44% 93%; /* #E6EEF3 */
+
+    --muted: 215 16% 47%; /* #64748B */
+    --muted-foreground: 205 15% 71%; /* #AAB8C1 */
+
+    --accent: 212 57% 10%; /* using surface for accent #0B1826 */
+    --accent-foreground: 208 44% 93%; /* #E6EEF3 */
+
+    --destructive: 0 84% 60%; /* #EF4444 */
+    --destructive-foreground: 208 44% 93%;
+
+    --border: 208 56% 18%; /* A slightly lighter version of card */
+    --input: 208 56% 13%; /* #0F2433 */
+    --ring: 188 100% 43%; /* #00B8D9 */
+
+    --radius: 0.75rem; /* 12px */
+
+    --accent-2: 39 92% 50%;
+    --success: 158 77% 40%;
+    --danger: 0 84% 60%;
+
+    --chart-1: 188 100% 43%;
+    --chart-2: 39 92% 50%;
+    --chart-3: 160 84% 40%;
+    --chart-4: 215 16% 47%;
+    --chart-5: 205 15% 71%;
+  }
+
+  .dark {
+    --background: 213 64% 9%;
+    --foreground: 208 44% 93%;
+    --card: 208 56% 13%;
+    --card-foreground: 208 44% 93%;
+    --popover: 212 57% 10%;
+    --popover-foreground: 208 44% 93%;
+    --primary: 188 100% 43%;
+    --primary-foreground: 213 64% 9%;
+    --secondary: 212 57% 10%;
+    --secondary-foreground: 208 44% 93%;
+    --muted: 215 16% 47%;
+    --muted-foreground: 205 15% 71%;
+    --accent: 212 57% 10%;
+    --accent-foreground: 208 44% 93%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 208 44% 93%;
+    --border: 208 56% 18%;
+    --input: 208 56% 13%;
+    --ring: 188 100% 43%;
+
+    --accent-2: 39 92% 50%;
+    --success: 158 77% 40%;
+    --danger: 0 84% 60%;
+
+    --chart-1: 188 100% 43%;
+    --chart-2: 39 92% 50%;
+    --chart-3: 160 84% 40%;
+    --chart-4: 215 16% 47%;
+    --chart-5: 205 15% 71%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-headline;
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "stats": {
+    "totalDonatedUSD": 25432,
+    "totalDistributedUSD": 20120,
+    "recipientsHelped": 1340,
+    "ngosOnboarded": 12
+  },
+  "donations": [
+    {
+      "id": "don_001",
+      "date": "2025-09-01",
+      "amountUSD": 50,
+      "currency": "BTC",
+      "status": "Distributed",
+      "tx": "0xPOP_DONATE_TX_01",
+      "recipients": 10,
+      "proof": "0xPOP_PROOF_1001"
+    },
+    {
+      "id": "don_002",
+      "date": "2025-09-10",
+      "amountUSD": 100,
+      "currency": "USDC",
+      "status": "Pending",
+      "tx": "0xPOP_DONATE_TX_02",
+      "recipients": 0,
+      "proof": null
+    }
+  ],
+  "ngos": [
+    {
+      "id": "ngo_01",
+      "name": "SafeHarbor",
+      "country": "India",
+      "verified": true,
+      "fundsReceivedUSD": 12000
+    }
+  ],
+  "recipients_sample": [
+    {
+      "uid": "r_1001",
+      "hashed": "sha256_mock_1",
+      "group": "refugee",
+      "credentialId": "cred_r_1001"
+    },
+    {
+      "uid": "r_1002",
+      "hashed": "sha256_mock_2",
+      "group": "women",
+      "credentialId": "cred_r_1002"
+    }
+  ],
+  "proofs": [
+    {
+      "id": "proof_1001",
+      "hash": "0xPOP_PROOF_1001",
+      "distributionTx": "0xPOP_DIST_TX_01",
+      "amountUSD": 2000,
+      "recipients": 100
+    }
+  ]
+}
